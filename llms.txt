@@ -1,0 +1,9 @@
+# PUBLIēTIKA
+
+> Website development and ethical digital marketing (social media, SEM/SEO, Meta Ads, market research, accessible websites, Drupal, free software). Honest, responsible and transparent communication. Phone: +34 682 607 796.
+
+## Pages
+
+- [Español](https://publitick.github.io/index.md): Marketing digital con enfoque ético (main page)
+- [English](https://publitick.github.io/en/index.md): Ethical digital marketing
+- [Français](https://publitick.github.io/fr/index.md): Marketing numérique éthique
