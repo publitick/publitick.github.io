@@ -2,12 +2,17 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="version" content="6">
+  <meta name="version" content="9">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="format-detection" content="telephone=no">
   <meta http-equiv="Cache-Control" content="public, max-age=86400">
   <meta http-equiv="Expires" content="86400">
   <title>PUBLIēTIKA — Marketing digital con enfoque ético</title>
+  <link rel="canonical" href="https://publitick.github.io/">
+  <link rel="alternate" hreflang="es" href="https://publitick.github.io/">
+  <link rel="alternate" hreflang="en" href="https://publitick.github.io/en/">
+  <link rel="alternate" hreflang="fr" href="https://publitick.github.io/fr/">
+  <link rel="alternate" hreflang="x-default" href="https://publitick.github.io/">
   <link rel="icon" type="image/png" href="img/favicon.png">
   <link rel="apple-touch-icon" href="img/favicon.png">
   <meta name="description" content="Construcción de páginas web y marketing digital con un enfoque ético. Gestión RRSS, SEM/SEO, Meta Ads, diseño web y más.">
@@ -23,240 +28,15 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Open+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --bg: #ffffff;
-      --fg: #000000;
-      --accent: #a0289e;
-      --muted: #6b6b6b;
-      --divider: #dddddd;
-      --black: #000000;
-      --blue: #2f70a0;
-      --purple: #a0289e;
-      --gold: #8a6520;
-      --cream: #f3f0e8;
-    }
-
-    html { font-size: 16px; }
-
-    body {
-      background: var(--bg);
-      color: var(--fg);
-      font-family: 'Courier Prime', monospace;
-      font-weight: 400;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      overflow-x: hidden;
-    }
-
-
-    /* HERO */
-    header {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 2rem 2rem 0;
-      gap: 2rem;
-    }
-
-    main { flex: 1; }
-
-    section.hero {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 2rem 2rem 2rem;
-      gap: 2rem;
-    }
-
-    .logo-wrap {
-      width: 140px;
-      margin: 0 auto;
-      display: block;
-    }
-    .logo-wrap img {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-
-    h1 {
-      font-family: 'Open Sans', sans-serif;
-      font-size: clamp(3rem, 8vw, 6rem);
-      font-weight: 500;
-      margin-bottom: 1.5rem;
-      line-height: 1;
-      letter-spacing: -0.01em;
-      color: var(--fg);
-    }
-
-    .tagline {
-      font-family: 'Open Sans', sans-serif;
-      font-size: clamp(1.4rem, 3vw, 2rem);
-      color: var(--fg);
-      letter-spacing: 0.02em;
-      text-transform: none;
-      font-weight: 700;
-      line-height: 1.4;
-    }
-
-    .tagline-sub {
-      font-size: clamp(1.1rem, 2vw, 1.5rem);
-      font-weight: 700;
-      font-family: 'Courier Prime', monospace;
-      color: var(--muted);
-      letter-spacing: 0.08em;
-    }
-
-    .brand-o, .brand-a {
-      color: var(--purple);
-    }
-
-    .brand-ka {
-      font-weight: 700;
-    }
-
-    /* SERVICES */
-    section {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      border-top: 1px solid var(--divider);
-    }
-
-    .service {
-      padding: 3rem 2.5rem;
-      border-right: 1px solid var(--divider);
-      text-align: center;
-    }
-    .service:last-child { border-right: none; }
-
-
-    h2 {
-      font-family: 'Open Sans', sans-serif;
-      font-size: clamp(1.3rem, 2.2vw, 1.65rem);
-      font-weight: 700;
-      line-height: 1.3;
-      margin-bottom: 1rem;
-      color: var(--purple);
-    }
-
-    .service p {
-      font-size: 1.15rem;
-      color: var(--muted);
-      line-height: 1.7;
-    }
-
-    .service-slogan {
-      font-family: 'Open Sans', sans-serif;
-      font-style: italic;
-      font-weight: 700;
-      color: var(--gold) !important;
-      margin-top: 1rem;
-    }
-
-    /* FOOTER */
-    footer {
-      border-top: 1px solid var(--divider);
-      padding: 3rem;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      gap: 1rem;
-    }
-
-    .footer-brand {
-      font-family: 'Courier Prime', monospace;
-      font-size: 1.5rem;
-      color: var(--fg);
-    }
-
-    .footer-right {
-      text-align: center;
-    }
-
-    .footer-tagline {
-      font-size: 1rem;
-      color: var(--fg);
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      display: block;
-      margin-bottom: 0.4rem;
-    }
-
-    .footer-phone {
-      font-size: 1rem;
-      color: var(--muted);
-      letter-spacing: 0.06em;
-      text-decoration: none;
-      user-select: all;
-      font-family: 'Open Sans', sans-serif;
-      font-weight: 300;
-    }
-    .copy-wrap {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-    .footer-muted {
-      font-size: 1rem;
-      color: var(--muted);
-    }
-
-    /* CLAIM */
-    .claim {
-      font-family: 'Courier Prime', monospace;
-      font-size: clamp(1rem, 2vw, 1.3rem);
-      font-weight: 400;
-      letter-spacing: 0.08em;
-      text-align: center;
-      color: var(--fg);
-      max-width: 700px;
-      line-height: 1.6;
-    }
-
-    /* BANNERS */
-    .banners {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 0;
-      width: 100%;
-    }
-
-    .banners img {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-
-    /* RESPONSIVE */
-    @media (max-width: 700px) {
-      nav { padding: 0.5rem 1.5rem; }
-      header { padding: 1rem 1.5rem 0; }
-      section.hero { padding: 1rem 1.5rem 2rem; }
-
-      section { grid-template-columns: 1fr; }
-      .service { border-right: none; border-bottom: 1px solid var(--divider); }
-      .service:last-child { border-bottom: none; }
-      footer { flex-direction: column; gap: 1.5rem; text-align: center; padding: 2rem 1.5rem; }
-      .footer-right { text-align: center; }
-      .service { text-align: center; }
-      h1, .tagline { text-align: center; }
-      .banners { grid-template-columns: 1fr; }
-      .tagline { padding: 1.5rem 0; }
-
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+
+  <nav class="language-switcher" aria-label="Idioma">
+    <a href="./" lang="es" hreflang="es" aria-current="page">Español</a>
+    <a href="en/" lang="en" hreflang="en">English</a>
+    <a href="fr/" lang="fr" hreflang="fr">Français</a>
+  </nav>
 
   <header>
     <div class="logo-wrap">
@@ -268,6 +48,7 @@
   <main>
     <section class="hero">
       <p class="claim">COMUNICACIÓN HONESTA, RESPONSABLE Y TRANSPARENTE</p>
+      <p class="announcement"><strong>En 2027</strong>, nuevas formas de crear tu web y ahorrar tiempo al publicar, con ayuda de la IA.</p>
       <div class="banners">
         <img src="img/banner1_blue.webp" srcset="img/banner1_blue_sm.webp 400w, img/banner1_blue.webp 800w" sizes="(max-width: 700px) 100vw, 33vw" alt="Comunicación honesta" width="800" height="800" loading="lazy">
         <img src="img/banner2_purple.webp" srcset="img/banner2_purple_sm.webp 400w, img/banner2_purple.webp 800w" sizes="(max-width: 700px) 100vw, 33vw" alt="Marketing ético" width="800" height="800" loading="lazy">
