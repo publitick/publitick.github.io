@@ -88,6 +88,28 @@ test.describe('menus', () => {
   });
 });
 
+test.describe('page width', () => {
+  for (const p of pages) {
+    test(`${p.path} is at most 1280px wide on a big screen`, async ({ page, isMobile }) => {
+      test.skip(isMobile, 'big screens only');
+      await page.setViewportSize({ width: 2560, height: 1000 });
+      await page.goto(p.path);
+      const width = await page.evaluate(() => document.body.getBoundingClientRect().width);
+      expect(width).toBeLessThanOrEqual(1280);
+    });
+
+    test(`${p.path} has no sideways scrolling at 320px`, async ({ page }) => {
+      await page.setViewportSize({ width: 320, height: 700 });
+      await page.goto(p.path);
+      const overflow = await page.evaluate(() =>
+        [...document.querySelectorAll('body *')]
+          .filter((el) => el.getBoundingClientRect().right > window.innerWidth + 1)
+          .map((el) => el.tagName + (el.className ? '.' + el.className : '')));
+      expect(overflow, 'elements wider than the screen').toEqual([]);
+    });
+  }
+});
+
 test.describe('contact form with consent', () => {
   for (const c of contactPages) {
     test(`${c.path}: cancel loads nothing from Google`, async ({ page }) => {

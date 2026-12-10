@@ -369,7 +369,8 @@ section.contact {
 .button-secondary:hover, .button-secondary:focus-visible { background: var(--cream); }
 
 #form-slot { width: 100%; max-width: 40rem; }
-.contact-form { width: 100%; height: 75vh; border: 1px solid var(--divider); }
+/* Height measured from the Google Form (about 510 px, 546 px on phones), plus room for error messages */
+.contact-form { width: 100%; height: 580px; border: 1px solid var(--divider); }
 
 dialog {
   margin: auto;
@@ -388,12 +389,31 @@ dialog h2 { margin-bottom: 1rem; }
   margin-top: 1.5rem;
 }
 
+/* MAX WIDTHS (advice from the Codex review): page 1280px, service text ~50 characters, announcement 640px like the form */
+body {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+}
+
+.announcement { max-width: 40rem; }
+
+.service h2 + p {
+  max-width: 50ch;
+  margin-inline: auto;
+  text-wrap: balance;
+}
+
+dialog { max-width: min(30rem, calc(100% - 2rem)); }
+
 /* RESPONSIVE */
 @media (max-width: 700px) {
-  /* Phones: languages on top (right), main menu below (center) */
+  /* Phones: languages on top, main menu below, both centered */
   .top-bar { grid-template-columns: 1fr; row-gap: 0.5rem; }
-  .top-bar .language-switcher { grid-column: 1; grid-row: 1; }
+  .top-bar .language-switcher { grid-column: 1; grid-row: 1; justify-self: center; }
   .top-bar .site-menu { grid-column: 1; grid-row: 2; }
+
+  .contact-form { height: 620px; }
 
   header { padding: 1rem 1.5rem 0; }
   section.hero { padding: 1rem 1.5rem 2rem; }
