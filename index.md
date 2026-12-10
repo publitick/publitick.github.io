@@ -6,6 +6,8 @@
 
 **En 2027**, nuevas formas de crear tu web y ahorrar tiempo al publicar.
 
+Construcción de páginas web & marketing digital, con un enfoque ético.
+
 ## Servicios
 
 ### Marketing Digital
@@ -19,6 +21,8 @@ Social Media · SEM/SEO · Meta Ads · Investigación de Mercados
 Landing pages · Optimización · Accesibilidad · Drupal · Software libre
 
 *Tu web. Tu propiedad. Sin ataduras.*
+
+*Marketing con conciencia.*
 
 ## Contacto
 

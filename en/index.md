@@ -6,6 +6,8 @@
 
 **In 2027**, new ways to build your website and save time publishing.
 
+Website development & digital marketing, with an ethical approach.
+
 ## Services
 
 ### Digital Marketing
@@ -19,6 +21,8 @@ Social media · SEM/SEO · Meta Ads · Market research
 Landing pages · Optimisation · Accessibility · Drupal · Free and open-source software
 
 *Your website. Yours to own and take with you.*
+
+*Marketing with a conscience.*
 
 ## Contact
 

@@ -5,7 +5,7 @@
 Have a project in mind? Tell us about it and we'll get back to you as soon as possible.
 
 - Contact form (Google Forms): https://publitick.github.io/en/contact/
-- Phone and WhatsApp: +34 694 212 077
+- Phone: +34 694 212 077
 
 ## Other languages
 

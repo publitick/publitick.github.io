@@ -6,6 +6,8 @@
 
 **En 2027**, de nouvelles façons de créer votre site web et de gagner du temps sur vos publications.
 
+Création de sites web et marketing numérique, avec une approche éthique.
+
 ## Services
 
 ### Marketing numérique
@@ -19,6 +21,8 @@ Réseaux sociaux · SEM/SEO · Meta Ads · Études de marché
 Pages de destination · Optimisation · Accessibilité · Drupal · Logiciels libres
 
 *Votre site vous appartient. Vous restez libre de le transférer.*
+
+*Marketing responsable.*
 
 ## Contact
 
