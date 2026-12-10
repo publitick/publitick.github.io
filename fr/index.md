@@ -24,6 +24,7 @@ Pages de destination · Optimisation · Accessibilité · Drupal · Logiciels li
 
 - Téléphone : +34 694 212 077
 - Site web : https://publitick.github.io/fr/
+- Formulaire de contact : https://publitick.github.io/fr/contact/
 
 ## Autres langues
 

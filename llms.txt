@@ -7,3 +7,6 @@
 - [Español](https://publitick.github.io/index.md): Marketing digital con enfoque ético (main page)
 - [English](https://publitick.github.io/en/index.md): Ethical digital marketing
 - [Français](https://publitick.github.io/fr/index.md): Marketing numérique éthique
+- [Contacto](https://publitick.github.io/contacto/index.md): Contact page (Spanish)
+- [Contact](https://publitick.github.io/en/contact/index.md): Contact page (English)
+- [Contact](https://publitick.github.io/fr/contact/index.md): Contact page (French)

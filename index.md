@@ -24,6 +24,7 @@ Landing pages · Optimización · Accesibilidad · Drupal · Software libre
 
 - Teléfono: +34 694 212 077
 - Web: https://publitick.github.io/
+- Formulario de contacto: https://publitick.github.io/contacto/
 
 ## Otros idiomas
 
