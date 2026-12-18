@@ -26,7 +26,7 @@ Pages de destination · Optimisation · Accessibilité · Drupal · Logiciels li
 
 ## Contact
 
-- Téléphone : +34 694 212 077
+- E-mail : hello@publietika.com
 - Site web : https://publitick.github.io/fr/
 - Formulaire de contact : https://publitick.github.io/fr/contact/
 

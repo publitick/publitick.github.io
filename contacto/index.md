@@ -5,7 +5,7 @@
 ¿Tienes un proyecto en mente? Cuéntanoslo y te respondemos lo antes posible.
 
 - Formulario de contacto (Google Forms): https://publitick.github.io/contacto/
-- Teléfono: +34 694 212 077
+- Email: hello@publietika.com
 
 ## Otros idiomas
 

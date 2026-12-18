@@ -37,7 +37,7 @@ test.describe('every page', () => {
       expect(response.status()).toBe(200);
       await expect(page.locator('html')).toHaveAttribute('lang', p.lang);
       await expect(page.locator('h1')).toHaveText(p.h1);
-      await expect(page.locator('footer .footer-phone')).toHaveText(/694.212.077/);
+      await expect(page.locator('footer .footer-email')).toHaveAttribute('href', 'mailto:hello@publietika.com');
 
       expect(errors, 'browser errors').toEqual([]);
       expect(google, 'requests to Google').toEqual([]);

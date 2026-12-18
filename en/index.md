@@ -26,7 +26,7 @@ Landing pages · Optimisation · Accessibility · Drupal · Free and open-source
 
 ## Contact
 
-- Phone: +34 694 212 077
+- Email: hello@publietika.com
 - Website: https://publitick.github.io/en/
 - Contact form: https://publitick.github.io/en/contact/
 
